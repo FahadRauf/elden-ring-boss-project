@@ -1,0 +1,302 @@
+{
+    "bosses": [
+      {
+        "id": "godrick",
+        "name": "Godrick the Grafted",
+        "area": "Stormveil Castle",
+        "image": "/img/godrick.jpg",
+        "hp": 6080,
+        "runes": 20000,
+        "strengths": ["Holy"],
+        "weaknesses": ["Standard", "Strike", "Pierce", "Slash"]
+      },
+      {
+        "id": "rennala",
+        "name": "Rennala, Queen of the Full Moon",
+        "area": "Academy of Raya Lucaria",
+        "image": "/img/rennala.jpg",
+        "phases": [
+          { "phase": 1, "hp": 3493 },
+          { "phase": 2, "hp": 4097 }
+        ],
+        "runes": 40000,
+        "strengths": ["Magic", "Status Effects"],
+        "weaknesses": ["Standard", "Pierce", "Slash"]
+      },
+      {
+        "id": "radahn",
+        "name": "Starscourge Radahn",
+        "area": "Redmane Castle",
+        "image": "/img/radahn.jpg",
+        "hp": 9572,
+        "runes": 70000,
+        "strengths": ["Holy", "Sleep"],
+        "weaknesses": ["Pierce", "Scarlet Rot"]
+      },
+      {
+        "id": "morgott",
+        "name": "Morgott, the Omen King",
+        "area": "Leyndell, Royal Capital",  
+        "image": "/img/morgott.jpg",
+        "hp": 10399,
+        "runes": 120000,
+        "strengths": ["Holy", "Sleep"],
+        "weaknesses": ["Slash"]
+      },
+      {
+        "id": "rykard",
+        "name": "Rykard, Lord of Blasphemy",
+        "area": "Volcano Manor",
+        "image": "/img/rykard.webp",
+        "hp": 89613,
+        "runes": 130000,
+        "strengths": ["Fire"],
+        "weaknesses": ["Standard", "Pierce", "Slash", "Frostbite"]
+      },
+      {
+        "id": "mohg",
+        "name": "Mohg, Lord of Blood",
+        "area": "Mohgwyn Palace",
+        "image": "/img/mohg.jpg",
+        "hp": 18389,
+        "runes": 420000,
+        "strengths": ["Fire"],
+        "weaknesses": ["Standard", "Pierce", "Slash", "Strike", "Hemorrhage"]
+      },
+      {
+        "id": "malenia",
+        "name": "Malenia, Blade of Miquella",
+        "area": "Elphael, Brace of the Haligtree",
+        "image": "/img/malenia.jpg",
+        "hp": 33251,
+        "runes": 480000,
+        "strengths": ["Holy", "Poison", "Scarlet Rot"],
+        "weaknesses": ["Hemorrhage", "Frostbite", "Fire"]
+      },
+      {
+        "id": "fortissax",
+        "name": "Lichdragon Fortissax",
+        "area": "Deeproot Depths",
+        "image": "/img/fortisax.webp",
+        "hp": 12903,
+        "runes": 90000,
+        "strengths": ["Lightning", "Holy"],
+        "weaknesses": ["Pierce"]
+      },
+      {
+        "id": "maliketh",
+        "name": "Beast Clergyman / Maliketh, the Black Blade",
+        "area": "Crumbling Farum Azula",
+        "image": "/img/malekith.png",
+        "hp": 10620,
+        "runes": 220000,
+        "strengths": ["Holy", "Sleep"],
+        "weaknesses": ["Standard", "Pierce", "Slash", "Strike"]
+      },
+      {
+        "id": "astel",
+        "name": "Astel, Naturalborn of the Void",
+        "area": "Grand Cloister",
+        "image": "/img/astel.jpg",
+        "hp": 11170,
+        "runes": 80000,
+        "strengths": ["Lightning", "Holy", "Magic", "Fire", "Frostbite Immunity"],
+        "weaknesses": ["Pierce", "Strike", "Standard", "Slash"]
+      },
+      {
+        "id": "ancestor_spirit",
+        "name": "Regal Ancestor Spirit",
+        "area": "Nokron, Eternal City",
+        "image": "/img/ancestorspirit.webp",
+        "hp": 6301,
+        "runes": 24000,
+        "strengths": ["Magic", "Status Effects"],
+        "weaknesses": ["Fire", "Holy"]
+      },
+      {
+        "id": "radagon_elden_beast",
+        "name": "Radagon & Elden Beast",
+        "area": "Erdtree",
+        "image": "/img/eldenbeast.webp",
+        "runes": 500000,
+        "phases": [
+          {
+            "name": "Radagon",
+            "hp": 13399,
+            "strengths": ["Holy", "Hemorrhage Immunity"],
+            "weaknesses": ["Fire", "Strike"]
+          },
+          {
+            "name": "Elden Beast",
+            "hp": 22127,
+            "strengths": ["Holy", "Status Immunity"],
+            "weaknesses": ["Physical"]
+          }
+        ]
+      },
+      {
+        "id": "godfrey",
+        "name": "Godfrey, First Elden Lord / Hoarah Loux",
+        "area": "Leyndell, Ashen Capital",
+        "image": "/img/godfrey.webp",
+        "hp": 21903,
+        "runes": 300000,
+        "phases": [
+          {
+            "phase": 1,
+            "weaknesses": ["Pierce", "Lightning"]
+          },
+          {
+            "phase": 2,
+            "strengths": ["Holy", "Sleep"],
+            "weaknesses": ["Slash"]
+          }
+        ]
+      },
+      {
+        "id": "fire_giant",
+        "name": "Fire Giant",
+        "area": "Flame Peak",
+        "image": "/img/firegiant.jpeg",
+        "hp": 42363,
+        "runes": 180000,
+        "strengths": ["Fire", "Frostbite"],
+        "weaknesses": ["Slash"]
+      },
+      {
+        "id": "placidusax",
+        "name": "Dragonlord Placidusax",
+        "area": "Crumbling Farum Azula",
+        "image": "/img/placidusax.webp",
+        "hp": 26651,
+        "runes": 280000,
+        "strengths": ["All Status Effects"],
+        "weaknesses": ["Pierce"]
+      },
+  
+      
+  
+      {
+        "id": "divine_beast",
+        "name": "Divine Beast Dancing Lion",
+        "area": "Belurat, Tower Settlement",
+        "image": "/img/dancinglion.png",
+        "hp": 22571,
+        "runes": 120000,
+        "strengths": ["Holy", "Magic", "Frostbite", "Lightning"],
+        "weaknesses": ["Pierce", "Fire", "Hemorrhage", "Scarlet Rot"]
+      },
+      {
+        "id": "rellana",
+        "name": "Rellana, Twin Moon Knight",
+        "area": "Castle Ensis",
+        "image": "/img/rellana.jpg",
+        "hp": 29723,
+        "runes": 240000,
+        "strengths": ["Slash", "Magic"],
+        "weaknesses": ["Pierce", "Lightning", "Poison", "Sleep", "Scarlet Rot"]
+      },
+      {
+        "id": "gaius",
+        "name": "Commander Gaius",
+        "area": "Black Keep",
+        "image": "/img/gaius.png",
+        "hp": 33871,
+        "runes": 230000,
+        "strengths": ["Slash", "Hemorrhage", "Frostbite"],
+        "weaknesses": ["Holy"]
+      },
+      {
+        "id": "scadutree_avatar",
+        "name": "Scadutree Avatar",
+        "area": "Scadutree Base",
+        "image": "/img/scaduavatar.png",
+        "phases": [
+          { "phase": 1, "hp": 7560 },
+          { "phase": 2, "hp": 13608 },
+          { "phase": 3, "hp": 13608 }
+        ],
+        "runes": 260000,
+        "strengths": ["Holy", "Magic", "Hemorrhage Immunity"],
+        "weaknesses": ["Fire", "Strike", "Frostbite"]
+      },
+      {
+        "id": "putrescent_knight",
+        "name": "Putrescent Knight",
+        "area": "Black Keep",
+        "image": "/img/putrescent.jpeg",
+        "hp": 20612,
+        "runes": 220000,
+        "strengths": ["Slash", "Pierce", "Poison Immunity", "Hemorrhage Immunity", "Frostbite Immunity"],
+        "weaknesses": ["Holy", "Scarlet Rot"]
+      },
+      {
+        "id": "midra",
+        "name": "Midra, Lord of the Frenzied Flame",
+        "area": "Midra’s Manse",
+        "image": "/img/midra.png",
+        "hp": 47171,
+        "runes": 410000,
+        "strengths": ["Fire", "Scarlet Rot", "Poison"],
+        "weaknesses": ["Slash"]
+      },
+      {
+        "id": "romina",
+        "name": "Romina, Saint of the Bud",
+        "area": "Church of the Bud",
+        "image": "/img/romina.png",
+        "hp": 35798,
+        "runes": 380000,
+        "strengths": ["Slash", "Scarlet Rot Immunity", "Poison Immunity"],
+        "weaknesses": ["Fire", "Frostbite"]
+      },
+      {
+        "id": "metyr",
+        "name": "Metyr, Mother of Fingers",
+        "area": "Finger Ruins of Miyr",
+        "image": "/img/metyr.png",
+        "hp": 43296,
+        "runes": 420000,
+        "strengths": ["Magic", "Lightning", "Fire", "Holy"],
+        "weaknesses": ["Slash"]
+      },
+      {
+        "id": "messmer",
+        "name": "Messmer the Impaler",
+        "area": "Black Keep",
+        "image": "/img/messmer.png",
+        "hp": 38981,
+        "runes": 400000,
+        "strengths": ["Fire"],
+        "weaknesses": ["Slash", "Frostbite", "Holy"]
+      },
+      {
+        "id": "bayle",
+        "name": "Bayle the Dread",
+        "area": "Jagged Peak",
+        "image": "/img/bayle.png",
+        "hp": 41612,
+        "runes": 490000,
+        "strengths": ["All Elements"],
+        "weaknesses": ["Pierce"]
+      },
+      {
+        "id": "consort_radahn",
+        "name": "Promised Consort Radahn",
+        "area": "Enir Elim",
+        "image": "/img/pcr.jpeg",
+        "hp": 46134,
+        "runes": 500000,
+        "phases": [
+          {
+            "phase": 1,
+            "weaknesses": ["Pierce", "Holy", "Scarlet Rot"]
+          },
+          {
+            "phase": 2,
+            "strengths": ["Standard", "Slash", "Strike", "Lightning", "Magic", "Fire", "Holy"]
+          }
+        ]
+      }
+    ]
+  }

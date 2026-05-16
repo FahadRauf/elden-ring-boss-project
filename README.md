@@ -1,70 +1,36 @@
-# Getting Started with Create React App
+# Tarnished Archive
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A small React app for browsing **Elden Ring**–style bosses: areas, HP (including multi-phase fights), rune rewards, strengths, and weaknesses. I built it so I could filter the list, jot down fight notes, and actually see progress instead of guessing how many I’d cleared.
 
-## Available Scripts
+## What it does
 
-In the project directory, you can run:
+- **Catalog** — boss cards with images, area, and runes; click through for a detail page with a banner-style header and tag-style resistances (including phase-specific ones where the data splits them out).
+- **Filters** — narrow the list by area, strength, or weakness (phase data counts too, so split fights still show up correctly).
+- **Progress** — mark bosses as defeated and see an overall count with a progress bar. That and your **per-boss notes** are saved in the browser (`localStorage`), so nothing hits a server.
+- **Look** — dark green and gold UI, loosely inspired by the game’s vibe.
 
-### `npm start`
+Boss data lives in `src/bosses.json`. This is a fan project and isn’t affiliated with FromSoftware or Bandai Namco.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Run it locally
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+Clone the repo, then:
 
-### `npm test`
+```bash
+cd elden-ring-boss-project
+npm install
+npm start
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Then open [http://localhost:3000](http://localhost:3000).
 
-### `npm run build`
+**Production build**
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+```bash
+npm run build
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Output goes to the `build` folder—handy for static hosting (GitHub Pages, Netlify, etc.).
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## Stack
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+React (Create React App), React Router, plain CSS. No backend.
